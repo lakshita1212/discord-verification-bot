@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+claims.json
+extra_attendees.json
+
+# real attendee list, never commit
+attendees.csv
