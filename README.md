@@ -176,12 +176,15 @@ the external monitor is set up.
 
 ```bash
 pip install -r requirements.txt
+cp .env.example .env               # then fill in your values
+cp attendees.example.csv attendees.csv   # then add your real attendee list
 python bot.py
 ```
 
 ### Environment variables
 
-Set these in Render (and in a local `.env` for development). `.env` is gitignored — never commit it.
+Set these in Render (and in a local `.env` for development). `.env.example` lists every variable
+with a short note on where to find it. `.env` is gitignored — never commit it.
 
 | Variable | What it is |
 |---|---|

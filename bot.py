@@ -12,6 +12,9 @@ import discord
 from discord.ext import commands
 from discord import app_commands, ui
 from flask import Flask
+from dotenv import load_dotenv
+
+load_dotenv()
 
 logging.basicConfig(
     level=logging.INFO,
